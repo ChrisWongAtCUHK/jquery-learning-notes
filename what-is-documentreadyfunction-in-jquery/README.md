@@ -1,0 +1,1 @@
+# [What is $document ready function in jquery](https://www.youtube.com/watch?v=l7JaPcGQYtk)

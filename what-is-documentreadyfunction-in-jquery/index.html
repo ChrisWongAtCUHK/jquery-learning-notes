@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What is $document ready function in jquery</title>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script type="text/javascript">
+    $(window).on("load", function () {
+      $("#div1").html("Height = " + $("#img1").height() + "<br/>" + "Width = " + $("#img1").width())
+    })
+  </script>
+</head>
+
+<body>
+  <div id="div1"></div>
+  <img id="img1" src="Chrysanthemum.jpg" />
+</body>
+
+</html>
